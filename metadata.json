@@ -1,0 +1,5 @@
+{
+  "name": "Continuous Attractor Network Navigation",
+  "description": "A React and TypeScript implementation of a biologically-inspired navigation demo using a Continuous Attractor Network (CAN). An agent learns to navigate towards a target using a ring attractor network and reward-modulated Hebbian learning.",
+  "requestFramePermissions": []
+}
